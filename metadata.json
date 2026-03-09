@@ -1,0 +1,5 @@
+{
+  "name": "Finance Tracker",
+  "description": "A personal finance application for logging spending entries, filtering/analyzing them via tags, and managing budgets.",
+  "requestFramePermissions": []
+}
